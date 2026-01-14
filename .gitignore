@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+htmlcov/
+.coverage
+*.log
+logs/*.log
+test_outputs/
+uploads/*
+!uploads/.gitkeep
+output/*
+!output/.gitkeep
+outputs/v2/*
+!outputs/v2/.gitkeep
+data/cache/*
+data/checkpoints/*
+data/temp/*
+data/*.db
+data/**/*.db
+*.pyc
+
+# Environment
+.env
+.env.local
+*.env
+
+# Build
+dist/
+build/
+*.egg-info/
